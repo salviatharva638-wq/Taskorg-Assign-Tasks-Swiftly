@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>TaskOrg App</title>
+        <link rel="stylesheet" href="/static/style.css">
+    </head>
+    <body>
+        <div class="top-nav-box">
+            <h1>TaskOrg App</h1>
+        </div>
+
+        <div class="content">
+            <h3>Assign Daily Tasks Swiftly!!</h3>   
+            <hr> 
+            
+            <div id="task-container">
+                <p class="no-tasks">No tasks found</p>
+            </div>
+
+            <button id="open-modal-btn">
+                Create new Task
+                <span class="plus-icon"> +</span>
+            </button>
+        </div>
+
+        <div id="modal-overlay" class="modal-overlay">
+            <div class="modal-box">
+                <button id="close-modal-btn" class="close-btn">&times;</button>
+                
+                <h3>Add New Task</h3>
+                <div class="input-form">
+                    <input type="text" id="task-name" placeholder="Enter task name...">
+                    <div class="time-inputs-grid">
+                        <div class="input-group">
+                            <p>Days:</p>
+                            <input type="number" id="task-days" placeholder="Days" min="0" value="0">
+                        </div>
+                        <div class="input-group">
+                            <p>Hours:</p>
+                            <input type="number" id="task-hours" placeholder="Hours" min="0" value="0">
+                        </div>
+                        <div class="input-group">
+                            <p>Minutes:</p>
+                            <input type="number" id="task-minutes" placeholder="Minutes" min="0" value="0">
+                        </div>
+                        <div class="input-group">
+                            <p>Seconds:</p>
+                            <input type="number" id="task-seconds" placeholder="Seconds" min="0" value="0">
+                        </div>
+                    </div>
+                </div>
+                <button id="submit-task-btn" class="save-task-btn">Save Task</button>
+            </div>
+        </div>
+
+        <script src="/static/script.js"></script>
+    </body>
+</html>
